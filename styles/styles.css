@@ -1,0 +1,117 @@
+body{
+    margin: 0;
+    background-color: rgb(223, 223, 223);
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+    background-color: pink;
+    padding: 15px 40px;
+    justify-content: space-between;
+
+}
+
+.logo{
+    color: rgb(255, 0, 153);
+}
+
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: rgb(255, 0, 153);
+    font-size: 18px;
+}
+
+.nav-links a:hover{
+    color: white;
+}
+    
+.footer-section{
+    background-color: pink;
+    color: rgb(255, 0, 153);
+    text-align: center;
+    padding: 10px 0px;
+}
+
+.section{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    padding: 20px;
+}
+
+.hero-img{
+    width: 250px;
+    border-radius: 80%;
+    object-fit: cover;
+    box-shadow: 0px 4px 20px rgb(105, 8, 89);
+}
+
+.hero-section h1{
+    font-size: 35px;
+    color: rgb(255, 0, 153);
+
+}
+.hero-section p{
+    font-size: 20px;
+    color: rgb(21, 35, 68);
+    margin: 0px;
+}
+
+.about-section{
+    text-align: center;
+}
+
+.socials{
+    display: flex;
+    gap: 10px;
+}
+
+.socials a{
+    text-decoration: none;
+    font-weight: bold;
+    color:  rgb(255, 0, 153);
+}
+
+.socials a:hover{
+    color: white;
+}
+
+.work-container{
+    display: flex;
+    gap: 15px;
+}
+h2{ color: rgb(255, 0, 153);
+
+}
+.card{
+    flex: 1;
+    background-color: pink;
+    border-radius: 12px ;
+
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    box-shadow:  0px 4px 20px rgb(105, 8, 89);
+}
+
+.card button{
+   color: black;
+   background-color: rgb(223, 223, 223);
+   border-radius: 10px;
+   border-width: 0px;
+   padding: 10px 30px;
+   cursor: pointer;
+}
+
+.card button:hover{
+    background-color: white;
+}
